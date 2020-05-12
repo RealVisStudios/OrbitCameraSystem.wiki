@@ -3,6 +3,7 @@ The OrbitCameraSystem contains two major components. A Orbit Camera and a Manage
 ## 1. Place a CameraManager
 
 Simply place a BP_OrbitCameraManager_MouseInput in you Level.
-`_To find it ViewOptions->ShowPluginContent and then in OrbitCameraSystem Content -> OrbitCameraManager_`
+
+`To find it ViewOptions->ShowPluginContent and then in OrbitCameraSystem Content -> OrbitCameraManager`
 
 ## 2. Place OrbitCameras
