@@ -14,5 +14,15 @@ _You can also Copy The BP_OrbitCameraManager_MouseInput to your Contentfolder an
 
 ## 2. Place OrbitCameras
 
-1. Place a BP_EnhancedOrbitCamera Actor into your scene. 
+Place a BP_EnhancedOrbitCamera Actor into your scene. 
 _either from OrbitCameraSystem/Content/EnhancedOrbitCamera or search in you Modes Tab for OrbitCamera_
+_You can only position it but not Rotate or scale it !_
+
+Now you can tweak your OrbitCamera
+* Setup your CineCamera Values 
+* Setup the OrbitCamera Rotation limits
+   * Start by setting the inital values
+   * then set you limits to the same value as inital
+   * now just move the camera via the inital slider to its maximum rotation values
+*
+* 
