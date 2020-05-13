@@ -7,12 +7,7 @@ You can find the Example Projects in your Unreal Editor under _OrbitCameraSystem
 
 The OrbitCameraSystem contains two major components. A Orbit Camera and a Manager Pawn.
 
-## 1. Place a CameraManager
-
-Simply place a BP_OrbitCameraManager_MouseInput in you Level.
-_You can also Copy The BP_OrbitCameraManager_MouseInput to your Contentfolder and exchange the inputs with your own._
-
-## 2. Place OrbitCameras
+## 1. Place OrbitCameras
 
 Place a BP_EnhancedOrbitCamera Actor into your scene. 
 _either from OrbitCameraSystem/Content/EnhancedOrbitCamera or search in you Modes Tab for OrbitCamera_
@@ -31,3 +26,15 @@ Now you can tweak your OrbitCamera
 * Set the Focus behaviour
    * Focus Origin will alway set the focal distance to the EnhancedOrbitCameras origin
    * AutoFocus will automatically set the focal distance to the first hit geometry
+
+
+## 2. Place a CameraManager
+
+* Simply place a BP_OrbitCameraManager_MouseInput in you Level.
+  _You can also Copy The BP_OrbitCameraManager_MouseInput to your Contentfolder and exchange the inputs with your own._
+* Set your default Camera
+* Either set AutoPossessPlayer to Player 0 or handle Possession via your own code
+* To switch between Cameras: 
+    * look at the OrbitCameraSystem/Content/Examples/Widget/BPW_CameraSelection Widget for an example
+    * use GetAllCameras or FindCamera to get available Cameras
+    * use SelectCamera to Transition between Cameras
