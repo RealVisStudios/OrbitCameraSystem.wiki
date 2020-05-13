@@ -24,5 +24,10 @@ Now you can tweak your OrbitCamera
    * Start by setting the inital values
    * then set you limits to the same value as inital
    * now just move the camera via the inital slider to its maximum rotation values
-*
-* 
+* Set Dolly Zoom behaviour
+   * set your distance / dolly values
+   * set your Focal Lenght / Zoom values
+   * You can also set inital Min and Max to the same value to disable either Distance or Focal Length
+* Set the Focus behaviour
+   * Focus Origin will alway set the focal distance to the EnhancedOrbitCameras origin
+   * AutoFocus will automatically set the focal distance to the first hit geometry
