@@ -1,5 +1,9 @@
 You can find the Example Projects in your Unreal Editor under _OrbitCameraSystem Content/Examples_. `To find it enable ViewOptions->ShowPluginContent in your content browser and then in OrbitCameraSystem Content -> OrbitCameraManager`
 
+
+***
+
+
 The OrbitCameraSystem contains two major components. A Orbit Camera and a Manager Pawn.
 
 ## 1. Place a CameraManager
