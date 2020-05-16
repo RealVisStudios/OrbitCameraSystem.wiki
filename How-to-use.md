@@ -30,12 +30,12 @@ Now you can tweak your OrbitCamera
 * Simply place a BP_OrbitCameraManager_MouseInput in you Level.
   _You can also Copy The BP_OrbitCameraManager_MouseInput to your Contentfolder and exchange the inputs with your own._
 * Set your default Camera
-* Either set AutoPossessPlayer to Player 0 or handle Possession via your own code
-* To switch between Cameras: 
-    * look at the OrbitCameraSystem/Content/Examples/Widget/BPW_CameraSelection Widget for an example
-    * use GetAllCameras or FindCamera to get available Cameras
-    * use SelectCamera to Transition between Cameras
+* Set AutoPossessPlayer to Player 0 if you want to handle activation automatically
 
 ## 3. Your Runtime Code
-_You can have a look at .../Plugins/OrbitCameraSystem/Content/Examples/Widget/BPW_CameraSelection.uasset for an implementation example_
+_You can have a look at .../Plugins/OrbitCameraSystem/Content/Examples/Widget/BPW_CameraSelection for an implementation example_
 
+* AutoPossess the BP_OrbitCameraManager you are using, or handle possession in your code
+* Use FindCamera or GetAllCameras of BP_OrbitCameraManager to get a reference to an Orbit Camera
+* Use SelelectCamera of BP_OrbitCameraManager
+   * _You can choose how you want to transition from your current OrbitCamera to the Selected one_
