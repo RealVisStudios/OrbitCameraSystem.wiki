@@ -6,7 +6,6 @@ You can find the Example Projects in your Unreal Editor under _OrbitCameraSystem
 
 
 The OrbitCameraSystem contains two major components. A Orbit Camera and a Manager Pawn.
-
 ## 1. Place OrbitCameras
 
 Place a BP_EnhancedOrbitCamera Actor into your scene. 
@@ -15,16 +14,14 @@ _You can only position it but not Rotate or scale it !_
 
 Now you can tweak your OrbitCamera
 * Setup your CineCamera Values 
-* Setup the OrbitCamera Rotation limits
-   * Start by setting the inital values
-   * then set you limits to the same value as inital
-   * now just move the camera via the inital slider to its maximum rotation values
-* Set Dolly Zoom behaviour
+* Setup the OrbitCamera Rotation limits (Initial, Min and Max)
+   * _You can Choose the Limit you want to Preview by the Dropdownbox of each section_
+* Set Distance/Dolly and Zoom behaviour
    * set your distance / dolly values
    * set your Focal Lenght / Zoom values
-   * You can also set inital Min and Max to the same value to disable either Distance or Focal Length
+   *_ You can also set inital Min and Max to the same value to disable either Distance or Focal Length_
 * Set the Focus behaviour
-   * Focus Origin will alway set the focal distance to the EnhancedOrbitCameras origin
+   * Focus Origin will always set the focal distance to the EnhancedOrbitCameras origin
    * AutoFocus will automatically set the focal distance to the first hit geometry
 
 
