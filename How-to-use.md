@@ -35,3 +35,7 @@ Now you can tweak your OrbitCamera
     * look at the OrbitCameraSystem/Content/Examples/Widget/BPW_CameraSelection Widget for an example
     * use GetAllCameras or FindCamera to get available Cameras
     * use SelectCamera to Transition between Cameras
+
+## 3. Your Runtime Code
+_You can have a look at .../Plugins/OrbitCameraSystem/Content/Examples/Widget/BPW_CameraSelection.uasset for an implementation example_
+
