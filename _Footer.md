@@ -1,0 +1,7 @@
+# Updates:
+## # 1.1.0
+
+- Fixed descriptions for a couple of functions and values
+- refactored Orbit Camera Component hierarchy. To have a cleaner setup which fixes some conceptional issues
+- Cameras Orbit Root Position is now decoupled form actor, so you can attach and move it with other objects
+- fixed some smooth transition bugs
