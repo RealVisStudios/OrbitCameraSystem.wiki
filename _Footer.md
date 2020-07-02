@@ -1,5 +1,5 @@
 # Updates:
-## # 1.1.0
+## 1.1.0
 
 - Fixed descriptions for a couple of functions and values
 - refactored Orbit Camera Component hierarchy. To have a cleaner setup which fixes some conceptional issues
