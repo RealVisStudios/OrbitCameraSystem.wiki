@@ -1,4 +1,8 @@
 # Updates:
+
+## v1.1.1:
+- Fixed RotateCamera() bug where Yaw input would also pitch the camera
+
 ## 1.1.0
 
 - Fixed descriptions for a couple of functions and values
