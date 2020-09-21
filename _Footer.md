@@ -6,6 +6,7 @@
 - Fixed Smoothtransition when OrbitCamera Actor has Yaw rotation as well
 - Removed LockActorRotation
 - Removed FindCamera, just use GetCameraByName or GetCamerasByTags
+- changed Camera Material
 
 ## v1.1.1:
 - Fixed RotateCamera() bug where Yaw input would also pitch the camera
