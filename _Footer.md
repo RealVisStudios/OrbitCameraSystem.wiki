@@ -7,6 +7,8 @@
 - Removed LockActorRotation
 - Removed FindCamera, just use GetCameraByName or GetCamerasByTags
 - changed Camera Material
+- Set default InitialPitch
+- Fixed Preview Selections not working when Camera was already saved with the level
 
 ## v1.1.1:
 - Fixed RotateCamera() bug where Yaw input would also pitch the camera
