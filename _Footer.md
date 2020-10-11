@@ -1,5 +1,8 @@
 # Updates:
 
+## v1.2.1:
+- fixed setLocation and PanInput 
+
 ## v1.2.0:
 - Implemented Inital Roll
 - Implemented Focus Offset
