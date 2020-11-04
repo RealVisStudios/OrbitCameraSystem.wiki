@@ -1,5 +1,13 @@
 # Updates:
 
+## upcomming release:
+- exposing ComplexTracing Bool
+
+## v1.2.2:
+- Fixed an issue with Tick was initially enabled for all OrbitCameras actors
+- Exposed TraceObjects to Array
+- Renamed ETransitionState Enum + Value + Added Redirectors
+
 ## v1.2.1:
 - fixed setLocation and PanInput 
 
