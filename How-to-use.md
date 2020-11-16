@@ -10,7 +10,6 @@ The OrbitCameraSystem contains two major components. A Orbit Camera and a Manage
 
 Place a BP_EnhancedOrbitCamera Actor into your scene. 
 _either from OrbitCameraSystem/Content/EnhancedOrbitCamera or search in you Modes Tab for OrbitCamera_
-_You can only position it but not Rotate or scale it !_
 
 Now you can tweak your OrbitCamera
 * Setup your CineCamera Values 
