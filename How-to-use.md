@@ -1,5 +1,5 @@
 You can find the Example Projects in your Unreal Editor under _OrbitCameraSystem/Content/Examples_. 
-**To see the Content of the OrbitCameraSystem you have to enable ViewOptions->ShowPluginContent in your content browser. This can be done by clicking on the "eye" in your contentbrowser and check the "Show Plugin Content" check box.**
+**To see the Content of the OrbitCameraSystem you have to enable ViewOptions->ShowPluginContent in your content browser. This can be done by clicking on the "eye" symbol in your contentbrowser and check the "Show Plugin Content" check box.**
 
 
 ***
