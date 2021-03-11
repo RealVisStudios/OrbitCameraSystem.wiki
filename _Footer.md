@@ -1,6 +1,12 @@
 # Updates:
 
-## upcomming release:
+## v1.2.4
+- Fixed SetAbsoluteCameraValues not working while camera is active
+- Fixed an issue with Camera rotation clamping
+- Added Current and target camera value display
+- Fixed Select Camera by name for runtime applications, introduced CameraID
+
+## v1.2.3
 - exposing ComplexTracing Bool
 
 ## v1.2.2:
